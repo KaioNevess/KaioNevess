@@ -2,7 +2,7 @@
 
 **Estudante de Ciência da Computação**
 
-Me chamo Kaio Leonardo Maciel Neves, tenho 18 anos e sou natural de Silveirânia–MG.  
+Me chamo Kaio Leonardo Maciel Neves, tenho 19 anos e sou natural de Silveirânia–MG.  
 Sou formado no ensino médio integrado ao curso técnico em Informática pelo IFRP, onde construí uma base sólida em tecnologia e programação.  
 
 Atualmente, curso Ciência da Computação e busco evoluir constantemente como desenvolvedor, explorando novas tecnologias e desenvolvendo projetos práticos.
